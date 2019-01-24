@@ -71,6 +71,8 @@ Ignoring the first two lines, which was the performance improvement done for Str
 
 A collision will occur when two different keys have the same hashCode, which can happen because two unequal objects in Java can have the same hashCode.
 
+![](https://github.com/Jagannath-Mishra/Java-Interview-Questions-And-Answers/blob/master/Images/002.jpg)
+
 ## Summary
 
 1) HashMap handles collision by using linked list to store map entries ended up in same array location or bucket location.
@@ -93,3 +95,4 @@ That's all about how HashMap in Java handles collisions. In general, this method
 
 From JDK 8, a balanced tree will be used to implement chaining instead of linked list to improve worst case performance of HashMap from O(n) to O(log n) for HashMap, LinkedHashMap, and ConcurrentHashMap. Since HashSet internally uses HashMap and LinkedHashSet internally uses LinkedHashMap they will also benefit from this performance improvement.
 
+`<link Read More>` : <https://javarevisited.blogspot.com/2016/01/how-does-java-hashmap-or-linkedhahsmap-handles.html#ixzz5T1F9Nwp1s>
