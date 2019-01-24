@@ -29,3 +29,7 @@ public boolean equals(Object o)
 }
 ```
 This should work
+
+https://github.com/Jagannath-Mishra/Java-Interview-Questions-And-Answers/blob/master/Images/001.jpg?raw=true
+
+![](https://github.com/Jagannath-Mishra/Java-Interview-Questions-And-Answers/blob/master/Images/001.jpg)
